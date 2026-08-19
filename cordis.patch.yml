@@ -1,0 +1,6 @@
+# dsh-web-summary: insert the plugin row into the profile's Cordis composition.
+# The `name` must match the npm package name; `id` is this plugin's identity
+# inside the composed bundle (keep it short, lowercase, dash-separated).
+- insert:
+    - id: web-summary
+      name: 'dsh-web-summary'
